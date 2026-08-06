@@ -163,18 +163,14 @@ Open the local dashboard in your browser.
 
 > Replace this image with your own screenshot.
 
-![Detection](assets/demo1.jpg)
+![Detection](assets/detection_result_1.png)
 
 ---
 
 ## Live Dashboard
 
-![Dashboard](assets/dashboard.png)
+![Dashboard](assets/result_2.png)
 
-
-## Hardware Setup
-
-![Hardware](assets/hardware.jpg)
 
 
 # 💡 Applications
