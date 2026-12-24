@@ -211,12 +211,9 @@ Open the local dashboard in your browser.
 # 👨‍💻 Author
 
 **Ahmed Sadi**
-
 B.Sc. in Electrical & Electronic Engineering
-
 Metropolitan University, Sylhet
-
-GitHub: https://github.com/gitofsadi
+DM: ahmedsadiabdulrazzaq@gmail.com
 
 
 
